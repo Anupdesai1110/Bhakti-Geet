@@ -1,0 +1,44 @@
+{
+ "schema": 2,
+ "id": "aarti-sukhasahita",
+ "kind": "aarti",
+ "title": "सुखसहिता दुःख रहिता",
+ "short": "सुखसहिता",
+ "subtitle": "मराठी",
+ "lang": "mr",
+ "source": {
+  "site": "mr.wikisource.org",
+  "page": "नित्यनेमावली/आरत्या",
+  "rev_id": 225096,
+  "url": "https://mr.wikisource.org/w/index.php?oldid=225096",
+  "chapter_url": "https://mr.wikisource.org/wiki/नित्यनेमावली/आरत्या",
+  "credit": "विकिस्रोत योगदानकर्ते (Wikisource contributors). नित्यनेमावली, संपादक R. D. Ranade, Academy of Comparative Philosophy and Religion, Belagavi, 1987",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ },
+ "licenses": {
+  "text": "CC BY-SA 4.0 — नित्यनेमावली (संपादक R. D. Ranade, Academy of Comparative Philosophy and Religion, Belagavi, 1987), मराठी विकिस्रोतावरील पाठ. विकि-मार्कअप साफ केला आहे; शब्द, अंक व ध्रु जसेच्या तसे आहेत."
+ },
+ "markup_note": "Wiki markup, page headers and the chapter index were removed. Wording, verse numbers and refrain markers are as printed. Kannada aartis are in Devanagari in this edition.",
+ "front": [],
+ "verses": [
+  {
+   "text_id": "aarti-sukhasahita",
+   "n": 1,
+   "devanagari": "सुखसहिता दुःख रहिता निर्मळ एकांता |\nकलिमल दहना गहना स्वामी समर्था ||\nन कळे ब्रह्मादिका अंत अनंता ।\nतो तूं आम्हां सुलभ जयकृपावंता ॥ १ ॥"
+  },
+  {
+   "text_id": "aarti-sukhasahita",
+   "n": 2,
+   "devanagari": "जयदेव जयदेव जय करुणाकरा |\nआरती ओंवाळू सद्गुरुमाहेरा ||धृ||\nमायेविण माहेर विश्रांति ठाव ।\nशब्दीं अर्थलाभ बोलणें वाव ||\nसद्गुरु प्रसादें सुलभ उपाव ।\nरामी रामदासा फळला सद्भाव ॥ २ ॥"
+  }
+ ],
+ "back": [],
+ "corrections": [],
+ "sources": {
+  "NITYA": {
+   "name": "नित्यनेमावली, संपादक R. D. Ranade, Academy of Comparative Philosophy and Religion, Belagavi, 1987 — मराठी विकिस्रोत, आरत्या (आवृत्ती 225096, मूळ आधार)",
+   "url": "https://mr.wikisource.org/w/index.php?oldid=225096"
+  }
+ }
+}

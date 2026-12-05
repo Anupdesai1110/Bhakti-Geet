@@ -11,6 +11,21 @@
 - The corrected texts are licensed **CC BY-SA 4.0** (share-alike), with the same attribution.
 - The underlying works (Ramaraksha, traditional; Samarth Ramdas, 17th century) are in the public domain.
 
+## Aartis (data/aarti/*.json)
+- नित्यनेमावली, compiled and edited by R. D. Ranade, Academy of Comparative Philosophy and Religion, Belagavi, 1987.
+- The आरत्या chapter (book pp. 46–56, fifteen aartis) is taken from Marathi Wikisource,
+  page "नित्यनेमावली/आरत्या", revision 225096
+  (https://mr.wikisource.org/w/index.php?oldid=225096; https://mr.wikisource.org/wiki/नित्यनेमावली/आरत्या),
+  by Wikisource contributors, licensed CC BY-SA 4.0
+  (https://creativecommons.org/licenses/by-sa/4.0/).
+  The publisher relicensed the book CC BY-SA 4.0 (Wikimedia VRT ticket 2023060210002841).
+- **Markup only.** Page headers, page numbers, wiki templates and the chapter's index numbers were removed,
+  and a word split by a hyphen at the end of a printed line was rejoined. Wording, verse numbers and refrain
+  markers (ध्रु / धृ) are as printed. The text was not corrected, modernized or translated.
+  Kannada aartis are in Devanagari in this edition, which is how the proofread Wikisource text records them.
+- These text files are CC BY-SA 4.0 (share-alike). See `data/aarti/NOTICE.md`.
+  The rest of this repository keeps the notices below; that code and the other texts are not relicensed by this chapter.
+
 ## Marathi meanings (field `meaning_mr`)
 AI-generated drafts, not yet reviewed by a person. No copyright is claimed; dedicated to the public domain under
 CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/). Once a human reviewer rewrites them, relicense them

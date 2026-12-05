@@ -1,0 +1,49 @@
+{
+ "schema": 2,
+ "id": "aarti-jyoti",
+ "kind": "aarti",
+ "title": "ज्योति बेळगुतदे",
+ "short": "ज्योति",
+ "subtitle": "कन्नड",
+ "lang": "kn",
+ "source": {
+  "site": "mr.wikisource.org",
+  "page": "नित्यनेमावली/आरत्या",
+  "rev_id": 225096,
+  "url": "https://mr.wikisource.org/w/index.php?oldid=225096",
+  "chapter_url": "https://mr.wikisource.org/wiki/नित्यनेमावली/आरत्या",
+  "credit": "विकिस्रोत योगदानकर्ते (Wikisource contributors). नित्यनेमावली, संपादक R. D. Ranade, Academy of Comparative Philosophy and Religion, Belagavi, 1987",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ },
+ "licenses": {
+  "text": "CC BY-SA 4.0 — नित्यनेमावली (संपादक R. D. Ranade, Academy of Comparative Philosophy and Religion, Belagavi, 1987), मराठी विकिस्रोतावरील पाठ. विकि-मार्कअप साफ केला आहे; शब्द, अंक व ध्रु जसेच्या तसे आहेत."
+ },
+ "markup_note": "Wiki markup, page headers and the chapter index were removed. Wording, verse numbers and refrain markers are as printed. Kannada aartis are in Devanagari in this edition.",
+ "front": [],
+ "verses": [
+  {
+   "text_id": "aarti-jyoti",
+   "n": 1,
+   "devanagari": "ज्योति बेळगुतदे |\nझगझग |\nज्योति बेळगुतदे ॥ प.॥\nअस्तमगिरि चन्न मस्तकदोळु चलुव ||\nवस्तु काणुतदे झगाझग || १ ||"
+  },
+  {
+   "text_id": "aarti-jyoti",
+   "n": 2,
+   "devanagari": "मानस तुदियलि ज्ञानके निलुकदे ।\nताने होळेयुतदे झगाझग || २ ||"
+  },
+  {
+   "text_id": "aarti-jyoti",
+   "n": 3,
+   "devanagari": "कंगळ मध्यदि तुंग गडडद योगि |\nअंग होळेयुतदे झगाझग ||\nलिंग होळेयुतदे झगाझग ||३||"
+  }
+ ],
+ "back": [],
+ "corrections": [],
+ "sources": {
+  "NITYA": {
+   "name": "नित्यनेमावली, संपादक R. D. Ranade, Academy of Comparative Philosophy and Religion, Belagavi, 1987 — मराठी विकिस्रोत, आरत्या (आवृत्ती 225096, मूळ आधार)",
+   "url": "https://mr.wikisource.org/w/index.php?oldid=225096"
+  }
+ }
+}

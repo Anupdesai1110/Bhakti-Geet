@@ -1,0 +1,55 @@
+{
+ "schema": 2,
+ "id": "aarti-panchaprana",
+ "kind": "aarti",
+ "title": "पंचप्राणवेंब आरति माडीरि",
+ "short": "पंचप्राण",
+ "subtitle": "कन्नड",
+ "lang": "kn",
+ "source": {
+  "site": "mr.wikisource.org",
+  "page": "नित्यनेमावली/आरत्या",
+  "rev_id": 225096,
+  "url": "https://mr.wikisource.org/w/index.php?oldid=225096",
+  "chapter_url": "https://mr.wikisource.org/wiki/नित्यनेमावली/आरत्या",
+  "credit": "विकिस्रोत योगदानकर्ते (Wikisource contributors). नित्यनेमावली, संपादक R. D. Ranade, Academy of Comparative Philosophy and Religion, Belagavi, 1987",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ },
+ "licenses": {
+  "text": "CC BY-SA 4.0 — नित्यनेमावली (संपादक R. D. Ranade, Academy of Comparative Philosophy and Religion, Belagavi, 1987), मराठी विकिस्रोतावरील पाठ. विकि-मार्कअप साफ केला आहे; शब्द, अंक व ध्रु जसेच्या तसे आहेत."
+ },
+ "markup_note": "Wiki markup, page headers and the chapter index were removed. Wording, verse numbers and refrain markers are as printed. Kannada aartis are in Devanagari in this edition.",
+ "front": [],
+ "verses": [
+  {
+   "text_id": "aarti-panchaprana",
+   "n": 1,
+   "devanagari": "पंचप्राणवेंब आरति माडीरि ।\nपंचतत्ववेंव वत्ति हच्विरि ।\nचंचलवृत्तिंयेंव घृतवन्हाकीरी |\nपंचकर्मेंद्रियगळ पहन माडींरि ।। १ ।।"
+  },
+  {
+   "text_id": "aarti-panchaprana",
+   "n": 2,
+   "devanagari": "जयदेव जयदेव जयपरमहंसा, गुरु-परमहंसा |\nदयमाडिदय्या नी एनगे सर्वेशा ||\nजयदेव जयदेव ॥ ध्रु ॥\nआदर परसि आरु चक्रा मीरिसिदि ।\nवेदके निलुकद निजगुणरत्ना तोरिसिदि ||\nआदिनाथनल्लि लक्ष्यविडिसोदि ।\nनादद मूलॐकारदोळु बेरिसीदि ।।\nजयदेव जयदेव ॥ २ ॥"
+  },
+  {
+   "text_id": "aarti-panchaprana",
+   "n": 3,
+   "devanagari": "तंदेत्रि मल्ल नी सद्गुरुनाथा ।\nकंदगे ज्ञानद वस्तु कोदूंथा दाता |\nसंदेह बिडिसि एनगे माडिदि प्रख्याता |\nछंददि भजिसुवे ना निनगे अवधूता ॥३॥"
+  }
+ ],
+ "back": [
+  {
+   "id": "close",
+   "kind": "prose",
+   "devanagari": "जयदेव जयदेव ॥"
+  }
+ ],
+ "corrections": [],
+ "sources": {
+  "NITYA": {
+   "name": "नित्यनेमावली, संपादक R. D. Ranade, Academy of Comparative Philosophy and Religion, Belagavi, 1987 — मराठी विकिस्रोत, आरत्या (आवृत्ती 225096, मूळ आधार)",
+   "url": "https://mr.wikisource.org/w/index.php?oldid=225096"
+  }
+ }
+}

@@ -10,11 +10,11 @@
   --bg: #FBF7EF; --surface: #FFFDF8; --ink: #2A1E14; --ink2: #5B4936; --accent: #9A3A10;
   --rule: #E3D7C3; --chip: #F2EADB; --scrim: rgba(35, 24, 12, .42);
   --shadow: 0 1px 2px rgba(60, 40, 20, .08), 0 6px 20px rgba(60, 40, 20, .10);
-  --serif: "NotoSerifDevaSub", "Noto Serif Devanagari", "Tiro Devanagari Marathi", "Kohinoor Devanagari", serif;
+  --serif: "NotoSerifDevaSub", "Noto Serif Devanagari", "Noto Serif Kannada", "Noto Sans Kannada", "Tiro Devanagari Marathi", "Kohinoor Devanagari", serif;
   /* cover titles are SVG outlines (covers/titles.json); a line without an outline falls back to this face */
-  --display: "NotoSerifDevaSub", "Noto Serif Devanagari", serif;
+  --display: "NotoSerifDevaSub", "Noto Serif Devanagari", "Noto Serif Kannada", "Noto Sans Kannada", serif;
   --sun: #E2A23B; /* cover art: sun disc and other warm second colour */
-  --sans: system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans Devanagari", "Kohinoor Devanagari", "Mangal", sans-serif;
+  --sans: system-ui, -apple-system, BlinkMacSystemFont, Inter, "Segoe UI", Roboto, "Noto Sans Devanagari", "Noto Sans Kannada", "Kohinoor Devanagari", "Mangal", sans-serif;
   /* typographic scale: set from JS (px) so measuring and rendering always agree */
   --fs: 34px; --mfs: 21px; --tfs: 21px; --afs: 15px; --lh: 1.9; --mlh: 1.7;
   --rgap: 10px; --mgap: 15px; --bgap: 30px; --colW: 320px; --padT: 28px;
@@ -290,6 +290,10 @@ body.reciting #rail { visibility: hidden; }
 .mark .e-soft { display: none; }
 .trow-text { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 2px; }
 .trow-title { font-family: var(--serif); font-size: 23px; line-height: 1.45; }
+.trow-lang { font-family: var(--sans); font-size: 14px; line-height: 1.3; color: var(--ink2); }
+.shelf-credit { margin: 8px 10px 8px; font-size: 14px; line-height: 1.5; color: var(--ink2); }
+.shelf-credit p { margin: 0; }
+.shelf-credit a { color: var(--ink); text-decoration-color: var(--accent); text-decoration-thickness: 2px; text-underline-offset: 3px; }
 .ring { flex: none; width: 44px; height: 44px; }
 .ring-track { fill: none; stroke: var(--rule); stroke-width: 3; }
 .ring-arc { fill: none; stroke: var(--accent); stroke-width: 3; stroke-linecap: round; }

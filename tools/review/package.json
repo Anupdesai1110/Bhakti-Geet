@@ -1,0 +1,13 @@
+{
+  "private": true,
+  "description": "Optional local review toolbar. Not part of the GitHub Pages site.",
+  "scripts": {
+    "build": "esbuild entry.js --bundle --format=iife --outfile=../../review/agentation.js --target=es2018"
+  },
+  "devDependencies": {
+    "agentation": "^3.1.2",
+    "esbuild": "^0.25.12",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  }
+}

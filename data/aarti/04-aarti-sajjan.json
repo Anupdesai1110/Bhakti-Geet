@@ -1,0 +1,49 @@
+{
+ "schema": 2,
+ "id": "aarti-sajjan",
+ "kind": "aarti",
+ "title": "आरती करा हो सज्जन",
+ "short": "सज्जन",
+ "subtitle": "मराठी",
+ "lang": "mr",
+ "source": {
+  "site": "mr.wikisource.org",
+  "page": "नित्यनेमावली/आरत्या",
+  "rev_id": 225096,
+  "url": "https://mr.wikisource.org/w/index.php?oldid=225096",
+  "chapter_url": "https://mr.wikisource.org/wiki/नित्यनेमावली/आरत्या",
+  "credit": "विकिस्रोत योगदानकर्ते (Wikisource contributors). नित्यनेमावली, संपादक R. D. Ranade, Academy of Comparative Philosophy and Religion, Belagavi, 1987",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ },
+ "licenses": {
+  "text": "CC BY-SA 4.0 — नित्यनेमावली (संपादक R. D. Ranade, Academy of Comparative Philosophy and Religion, Belagavi, 1987), मराठी विकिस्रोतावरील पाठ. विकि-मार्कअप साफ केला आहे; शब्द, अंक व ध्रु जसेच्या तसे आहेत."
+ },
+ "markup_note": "Wiki markup, page headers and the chapter index were removed. Wording, verse numbers and refrain markers are as printed. Kannada aartis are in Devanagari in this edition.",
+ "front": [],
+ "verses": [
+  {
+   "text_id": "aarti-sajjan",
+   "n": 1,
+   "devanagari": "आरती करा हो सज्जन |\nद्वैतभाव टाकून ॥धृ॥\nविवेक सद्बुद्धि ।\nसद्बुद्धि |\nलक्ष लावुनी पदीं ।।\nअंत:-करण |\nमनशुद्धि ।\nद्वैतातीतें बुद्धि ||१||"
+  },
+  {
+   "text_id": "aarti-sajjan",
+   "n": 2,
+   "devanagari": "इडा पिंगळा |\nसुषुम्ना |\nमार्ग आहे कठीण ||\nत्रिकूट संगम |\nसमर्जन महालिंग दर्शन ||२||"
+  },
+  {
+   "text_id": "aarti-sajjan",
+   "n": 3,
+   "devanagari": "चिन्मय गुरुमुर्ति |\nगुरुमूर्ति ।\nअणुरेणू भासती ॥\nबुद्धि भासाची |\nभासाचि ।\nगुरुपुत्र जाणती ॥३॥"
+  }
+ ],
+ "back": [],
+ "corrections": [],
+ "sources": {
+  "NITYA": {
+   "name": "नित्यनेमावली, संपादक R. D. Ranade, Academy of Comparative Philosophy and Religion, Belagavi, 1987 — मराठी विकिस्रोत, आरत्या (आवृत्ती 225096, मूळ आधार)",
+   "url": "https://mr.wikisource.org/w/index.php?oldid=225096"
+  }
+ }
+}

@@ -1,0 +1,49 @@
+{
+ "schema": 2,
+ "id": "aarti-dasbodha",
+ "kind": "aarti",
+ "title": "जय जया दासबोधा",
+ "short": "दासबोध",
+ "subtitle": "मराठी",
+ "lang": "mr",
+ "source": {
+  "site": "mr.wikisource.org",
+  "page": "नित्यनेमावली/आरत्या",
+  "rev_id": 225096,
+  "url": "https://mr.wikisource.org/w/index.php?oldid=225096",
+  "chapter_url": "https://mr.wikisource.org/wiki/नित्यनेमावली/आरत्या",
+  "credit": "विकिस्रोत योगदानकर्ते (Wikisource contributors). नित्यनेमावली, संपादक R. D. Ranade, Academy of Comparative Philosophy and Religion, Belagavi, 1987",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ },
+ "licenses": {
+  "text": "CC BY-SA 4.0 — नित्यनेमावली (संपादक R. D. Ranade, Academy of Comparative Philosophy and Religion, Belagavi, 1987), मराठी विकिस्रोतावरील पाठ. विकि-मार्कअप साफ केला आहे; शब्द, अंक व ध्रु जसेच्या तसे आहेत."
+ },
+ "markup_note": "Wiki markup, page headers and the chapter index were removed. Wording, verse numbers and refrain markers are as printed. Kannada aartis are in Devanagari in this edition.",
+ "front": [],
+ "verses": [
+  {
+   "text_id": "aarti-dasbodha",
+   "n": 1,
+   "devanagari": "जय जया दासबोधा ग्रंथराजा प्रसिद्धा |\nआरती ओवाळीन विमळज्ञान बाळबोधा ||ध्रु||\nवेदांत-संमतींचा काव्यसिंधु भरला |\nश्रुतिशास्त्रग्रंथगीता साक्ष संगम केला ।\nमहानुभाव संतजनीं अनुभव चाखिला |\nअज्ञान जडजीवा मार्ग सुगम झाला ॥ १ ॥"
+  },
+  {
+   "text_id": "aarti-dasbodha",
+   "n": 2,
+   "devanagari": "नवविधा भक्तिपंथें रामरूप अनुभवी ।\nचातुर्यनिधी मोठा मायाचक्र उगवी |\nहरिहरहृदयींचें गुह्य प्रकट दावी ।\nबद्धचि सिद्ध झाले असंख्यांत मानवी ॥ २ ॥"
+  },
+  {
+   "text_id": "aarti-dasbodha",
+   "n": 3,
+   "devanagari": "वीसही दशकींचा अनुभव जो पाहे ।\nनित्यनेम विवरितां स्वयें ब्रह्मचि होये ।\nअपार पुण्य गाठीं तरि श्रवण लाहे ।\nकल्याण लेखकाचें भावगर्भ हृदयीं ।। ३ ।।"
+  }
+ ],
+ "back": [],
+ "corrections": [],
+ "sources": {
+  "NITYA": {
+   "name": "नित्यनेमावली, संपादक R. D. Ranade, Academy of Comparative Philosophy and Religion, Belagavi, 1987 — मराठी विकिस्रोत, आरत्या (आवृत्ती 225096, मूळ आधार)",
+   "url": "https://mr.wikisource.org/w/index.php?oldid=225096"
+  }
+ }
+}

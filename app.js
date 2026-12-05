@@ -5,7 +5,7 @@
  */
 'use strict';
 (() => {
-  const APP_VERSION = '3.2.0';
+  const APP_VERSION = '3.3.0';
   const STORE_KEY = 'bhakti.v2';
   const FONT_FAMILY = 'NotoSerifDevaSub';
   const SIZE_MIN = 20, SIZE_MAX = 56, SIZE_DEFAULT = 34;
@@ -13,6 +13,8 @@
   const THEME_BG = { paper: '#FBF7EF', sepia: '#F1E3C6', night: '#14110E' };
   const DIG = '०१२३४५६७८९';
   const dn = (n) => String(n).replace(/[0-9]/g, (d) => DIG[+d]);
+  // Kannada aartis in this edition are written in Devanagari, so the reading language tag stays Marathi.
+  const scriptLang = (lang) => (lang === 'kn' ? 'mr' : (lang || 'mr'));
   const $ = (s, r = document) => r.querySelector(s);
   const $$ = (s, r = document) => Array.from(r.querySelectorAll(s));
   const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
@@ -246,7 +248,7 @@
   function measure(g) {
     const meas = $('#measure');
     meas.style.width = g.colW + 'px';
-    meas.setAttribute('lang', text.lang);
+    meas.setAttribute('lang', scriptLang(text.lang));
     // 1. which verses need pada-per-line layout at this size
     meas.innerHTML = '<div class="pbody">' + blocks.map((b, i) => (b.kind === 'verse'
       ? `<div class="blk verse nowrap" data-i="${i}"><p class="vtext">${b.lines.map((l) => `<span class="row">${lineHTML(l)}</span>`).join(' ')}</p></div>` : '')).join('') + '</div>';
@@ -310,7 +312,7 @@
   }
   const isCover = (p) => !!(p && p.length && blocks[p[0].i] && blocks[p[0].i].kind === 'cover');
   const pageHTML = (p) => (isCover(p) ? coverHTML(false)
-    : `<div class="pbody" lang="${esc(text.lang)}">${p.map((part) => blockHTML(blocks[part.i], rows[part.i], part.from, part.to)).join('')}</div>`);
+    : `<div class="pbody" lang="${esc(scriptLang(text.lang))}">${p.map((part) => blockHTML(blocks[part.i], rows[part.i], part.from, part.to)).join('')}</div>`);
   function pageLabel(p) {
     if (!p || isCover(p)) return ''; // the indicator does not count the cover
     const ns = [], labels = [];
@@ -407,7 +409,7 @@
     return `<div class="pbody cover${coverRow && !inScroll ? ' row' : ''}" data-id="cover">`
       + art
       + '<div class="cover-text">' + (coverTrim < 1 || inScroll ? '<p class="cover-shri" aria-hidden="true">॥ श्री ॥</p>' : '')
-      + `<h1 class="cover-title" lang="${esc(text.lang)}" aria-label="${esc(text.title)}">${lines.map((l) => titleLineHTML(l, text.lang)).join('')}</h1>`
+      + `<h1 class="cover-title" lang="${esc(scriptLang(text.lang))}" aria-label="${esc(text.title)}">${lines.map((l) => titleLineHTML(l, text.lang)).join('')}</h1>`
       + (text.subtitle ? `<p class="cover-sub">${esc(text.subtitle)}</p>` : '')
       + (text.author ? `<p class="cover-author">${esc(text.author)}</p>` : '')
       + slot
@@ -609,7 +611,7 @@
   function disconnectIO() { if (io) { io.disconnect(); io = null; } }
   function renderScroller(anchor) {
     const sc = $('#scroller');
-    sc.innerHTML = `<div class="sbody" lang="${esc(text.lang)}">${blocks.map((b, i) => (b.kind === 'cover' ? coverHTML(true) : blockHTML(b, rows[i], 0, rows[i].length))).join('')}</div>`;
+    sc.innerHTML = `<div class="sbody" lang="${esc(scriptLang(text.lang))}">${blocks.map((b, i) => (b.kind === 'cover' ? coverHTML(true) : blockHTML(b, rows[i], 0, rows[i].length))).join('')}</div>`;
     $('#viewport').hidden = true; sc.hidden = false;
     const id = anchor && (anchor.id || anchor);
     const el = id ? sc.querySelector(`[data-id="${CSS.escape(id)}"]`) : null;
@@ -699,8 +701,8 @@
   }
   function setLocName() {
     const name = text ? text.short : '';
-    $('#locName').textContent = name; $('#locName').setAttribute('lang', text ? text.lang : 'mr');
-    $('#libBackName').textContent = name; $('#libBackName').setAttribute('lang', text ? text.lang : 'mr');
+    $('#locName').textContent = name; $('#locName').setAttribute('lang', text ? scriptLang(text.lang) : 'mr');
+    $('#libBackName').textContent = name; $('#libBackName').setAttribute('lang', text ? scriptLang(text.lang) : 'mr');
     $('#libBack').hidden = !text; $('#library .view-foot').hidden = !text; // first visit: nothing to go back to yet
   }
   let toastTimer = 0;
@@ -781,8 +783,8 @@
   async function makeShareFile(b) {
     try { await document.fonts.load(`60px "${FONT_FAMILY}"`, 'श्री'); } catch (e) { /* fallback font */ }
     const W = 1080, H = 1350, M = 96;
-    const c = document.createElement('canvas'); c.width = W; c.height = H; c.setAttribute('lang', text.lang);
-    const x = c.getContext('2d'); try { x.lang = text.lang; } catch (e) { /* older engines */ }
+    const c = document.createElement('canvas'); c.width = W; c.height = H; c.setAttribute('lang', scriptLang(text.lang));
+    const x = c.getContext('2d'); try { x.lang = scriptLang(text.lang); } catch (e) { /* older engines */ }
     x.fillStyle = '#FBF7EF'; x.fillRect(0, 0, W, H);
     x.strokeStyle = '#E3D7C3'; x.lineWidth = 3; x.strokeRect(44, 44, W - 88, H - 88);
     x.textAlign = 'center'; x.textBaseline = 'alphabetic';
@@ -889,9 +891,11 @@
     const p = progressOf(t.id, t.verses);
     const g = groupOf(t.deity) || {};
     const sr = [now ? 'आता उघडे' : '', progressWords(t, p)].filter(Boolean).join(' · ');
+    const langName = kindOf(t) === 'aarti' ? ((catalog.languages.find((l) => l.id === t.lang) || {}).name || '') : '';
     return `<li><button type="button" class="trow" data-id="${esc(t.id)}"${now ? ' aria-current="true"' : ''}>`
       + `<span class="mark" aria-hidden="true">${markHTML(g)}</span>`
-      + `<span class="trow-text"><span class="trow-title" lang="${esc(t.lang)}">${esc(t.title)}</span></span>`
+      + `<span class="trow-text"><span class="trow-title" lang="${esc(scriptLang(t.lang))}">${esc(t.title)}</span>`
+      + (langName ? `<span class="trow-lang">${esc(langName)}</span>` : '') + `</span>`
       + ringSVG(p) + (sr ? `<span class="sr"> · ${esc(sr)}</span>` : '') + '</button></li>';
   }
   function renderLibrary() {
@@ -909,7 +913,10 @@
         for (const g of deities) { const sub = items.filter((t) => t.deity === g.id); if (sub.length) lists += `<h3 class="shelf-sub">${esc(g.name)}</h3><ul class="rows">${sub.map(rowHTML).join('')}</ul>`; }
       } else lists = `<ul class="rows">${items.map(rowHTML).join('')}</ul>`;
       // a heading only when there is more than one kind (स्तोत्रे and आरत्या): a single list needs none
-      html += kinds.length > 1 ? `<section class="shelf" aria-labelledby="shelf-${kind}"><h2 class="shelf-head" id="shelf-${kind}">${KIND_HEAD[kind]}</h2>${lists}</section>` : `<section class="shelf">${lists}</section>`;
+      const credit = kind === 'aarti' ? aartiCreditHTML(false) : '';
+      const head = kinds.length > 1 ? `<h2 class="shelf-head" id="shelf-${kind}">${KIND_HEAD[kind]}</h2>` : '';
+      const labelled = kinds.length > 1 ? ` aria-labelledby="shelf-${kind}"` : '';
+      html += `<section class="shelf"${labelled}>${head}${credit}${lists}</section>`;
     }
     $('#shelf').innerHTML = html;
   }
@@ -982,11 +989,22 @@
   }
 
   /* --------------------------------------------------------------- credits */
+  function aartiCreditHTML(asBlock) {
+    const c = catalog && catalog.aarti_credit;
+    if (!c || !catalog.texts.some((t) => kindOf(t) === 'aarti')) return '';
+    const link = (href, label) => `<a href="${esc(href)}" target="_blank" rel="noopener">${label}</a>`;
+    const body = `<p>${link(c.page_url, esc(c.work))}, ${esc(c.editor)}, ${esc(c.publisher)}, ${esc(String(c.year))}. `
+      + `${link(c.license_url, esc(c.license))} via ${esc(c.via)}. ${esc(c.note)}</p>`;
+    return asBlock ? `<h3>आरत्या</h3>${body}` : `<div class="shelf-credit">${body}</div>`;
+  }
   async function renderCredits() {
     const list = [];
-    for (const e of catalog.texts) { try { list.push(textCache[e.id] || (textCache[e.id] = await loadJSON(e.file))); } catch (err) { /* offline and not cached */ } }
+    for (const e of catalog.texts) {
+      if (kindOf(e) === 'aarti') continue; // one shared credit for the chapter, above the stotras
+      try { list.push(textCache[e.id] || (textCache[e.id] = await loadJSON(e.file))); } catch (err) { /* offline and not cached */ }
+    }
     const link = (href, label) => `<a href="${esc(href)}" target="_blank" rel="noopener">${label}</a>`;
-    $('#credits').innerHTML = list.map((t) => {
+    $('#credits').innerHTML = aartiCreditHTML(true) + list.map((t) => {
       const added = t.corrections.filter((c) => c.kind === 'added');
       const second = t.second_source;
       return `<h3 class="dev" lang="${esc(t.lang)}">${esc(t.title)}</h3>`

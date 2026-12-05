@@ -1,0 +1,65 @@
+{
+ "schema": 2,
+ "id": "aarti-gurudeva",
+ "kind": "aarti",
+ "title": "जय जय श्रीगुरुदेवा",
+ "short": "श्रीगुरुदेवा",
+ "subtitle": "मराठी",
+ "lang": "mr",
+ "source": {
+  "site": "mr.wikisource.org",
+  "page": "नित्यनेमावली/आरत्या",
+  "rev_id": 225096,
+  "url": "https://mr.wikisource.org/w/index.php?oldid=225096",
+  "chapter_url": "https://mr.wikisource.org/wiki/नित्यनेमावली/आरत्या",
+  "credit": "विकिस्रोत योगदानकर्ते (Wikisource contributors). नित्यनेमावली, संपादक R. D. Ranade, Academy of Comparative Philosophy and Religion, Belagavi, 1987",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ },
+ "licenses": {
+  "text": "CC BY-SA 4.0 — नित्यनेमावली (संपादक R. D. Ranade, Academy of Comparative Philosophy and Religion, Belagavi, 1987), मराठी विकिस्रोतावरील पाठ. विकि-मार्कअप साफ केला आहे; शब्द, अंक व ध्रु जसेच्या तसे आहेत."
+ },
+ "markup_note": "Wiki markup, page headers and the chapter index were removed. Wording, verse numbers and refrain markers are as printed. Kannada aartis are in Devanagari in this edition.",
+ "front": [
+  {
+   "id": "note",
+   "kind": "prose",
+   "devanagari": "( चाल :- जय जय गुरुलिंगा )"
+  }
+ ],
+ "verses": [
+  {
+   "text_id": "aarti-gurudeva",
+   "n": 1,
+   "devanagari": "जय जय श्रीगुरुदेवा |\nवाढवि सद्भावा |\nभक्त-जनांना दावा ।\nअक्षय निज ठेवा ||ध्रु०||\nनवयुगिचा वर संत |\nअभिनव हृदयात |\nनवजीवनमूल्यांना फुलविसी गा त्वरित ||१||"
+  },
+  {
+   "text_id": "aarti-gurudeva",
+   "n": 2,
+   "devanagari": "विज्ञानात्मज्ञान ।\nपूरक जाणोन |\nतेणे करण्या कथिसी |\nजीवन परिपूर्ण ॥२॥"
+  },
+  {
+   "text_id": "aarti-gurudeva",
+   "n": 3,
+   "devanagari": "आत्मज्ञानाचार्या ।\nसाक्षाच्चित्सूर्या |\nआत्मप्रभा दावुनिया ।\nधन्य करिसि आर्या ||३||"
+  },
+  {
+   "text_id": "aarti-gurudeva",
+   "n": 4,
+   "devanagari": "स्वानंदास्तव येत ।\nभाविकजन आर्त ।\nनाम-सुधा सेवुनिया |\nहोती कृतार्थ ॥४॥"
+  },
+  {
+   "text_id": "aarti-gurudeva",
+   "n": 5,
+   "devanagari": "आरती मनोहर |\nमंगलमय थोर ।\nओवाळी प्रेमभरे करी जय जयकार ॥५॥"
+  }
+ ],
+ "back": [],
+ "corrections": [],
+ "sources": {
+  "NITYA": {
+   "name": "नित्यनेमावली, संपादक R. D. Ranade, Academy of Comparative Philosophy and Religion, Belagavi, 1987 — मराठी विकिस्रोत, आरत्या (आवृत्ती 225096, मूळ आधार)",
+   "url": "https://mr.wikisource.org/w/index.php?oldid=225096"
+  }
+ }
+}
