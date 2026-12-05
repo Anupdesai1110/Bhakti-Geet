@@ -60,41 +60,53 @@ for e in catalog['texts']:
     d = json.load(open(rel(e['file']), encoding='utf-8'))
     if d['id'] != e['id'] or d['lang'] != e['lang']: fail(f"{e['id']}: catalog/data mismatch")
     if d.get('kind', 'stotra') != e.get('kind', 'stotra'): fail(f"{e['id']}: catalog/data kind mismatch")
-    if e.get('kind') == 'aarti':
-        rf = d.get('refrain')
-        if not rf or not rf.get('devanagari', '').strip() or rf.get('after') not in range(1, len(d['verses']) + 1):
-            fail(f"{e['id']}: an aarti needs its refrain (ध्रुपद) and the stanza it follows")
-        if not d.get('second_source', {}).get('url'): fail(f"{e['id']}: an aarti needs its second source")
+    if e.get('kind') == 'aarti' and d.get('refrain') is not None:
+        rf = d['refrain']
+        if not rf.get('devanagari', '').strip() or rf.get('after') not in range(1, len(d['verses']) + 1):
+            fail(f"{e['id']}: a refrain block needs its text and the stanza it follows")
     ns = [v['n'] for v in d['verses']]
     if ns != list(range(1, len(ns) + 1)): fail(f"{e['id']}: verses not numbered 1..n")
     if len(ns) != e['verses']: fail(f"{e['id']}: catalog says {e['verses']} verses, data has {len(ns)}")
     for v in d['verses']:
-        if not v['devanagari'].rstrip().endswith('॥' + dn(v['n']) + '॥'): fail(f"{e['id']} {v['n']}: does not end with its number")
+        # Stotras use one normalized danda. Aartis keep the print's own dandas and spacing,
+        # so the number only has to be present, not rewritten as ॥१॥.
+        if e.get('kind') == 'aarti':
+            if dn(v['n']) not in v['devanagari']: fail(f"{e['id']} {v['n']}: verse number missing from the text")
+        elif not v['devanagari'].rstrip().endswith('॥' + dn(v['n']) + '॥'):
+            fail(f"{e['id']} {v['n']}: does not end with its number")
         if e.get('kind', 'stotra') == 'stotra' and not v.get('meaning_mr', '').strip(): fail(f"{e['id']} {v['n']}: empty meaning")
     texts[e['id']] = d
 
 # ------------------------------------------------------------------ 2. CORRECTIONS.md
 out = ['# दुरुस्त्या व पाठभेद (Corrections and variants)', '',
-       'Policy: the pinned wiki revision (Wikisource for the stotras, Wikibooks for the aartis) is the base text. A reading is changed only when it is a clear error',
+       'Policy: the pinned wiki revision is the base text. A reading is changed only when it is a clear error',
        '(typo, broken word, grammar, metre) **and** the corrected reading is attested in at least one other source.',
        'Readings where sources merely differ are recorded as variants and left unchanged for the human reviewer.',
-       'This file is generated from `data/*.json` by `tools_build_data.py`.', '']
+       'This file is generated from `data/*.json` and `data/aarti/*.json` by `tools_build_data.py`.', '']
 for tid, d in texts.items():
     src = d['sources']
-    out += [f"## {d['title']} ({tid})", '',
-            f"Base: [{d['source']['site']} — {d['source']['page']}]({d['source']['url']}), revision {d['source']['rev_id']}, "
-            f"{d['source']['credit']}, CC BY-SA 4.0. Corrected text: CC BY-SA 4.0. "
-            + ('Meanings: CC0 1.0 (AI draft, unreviewed).' if d.get('kind', 'stotra') == 'stotra' else 'Meanings: none yet.'), '']
+    base = (f"Base: [{d['source']['site']} — {d['source']['page']}]({d['source']['url']}), revision {d['source']['rev_id']}, "
+            f"{d['source']['credit']}, CC BY-SA 4.0. ")
+    if d.get('kind') == 'aarti':
+        base += 'Markup cleaned (page furniture and wiki syntax removed; a word split only by a line-end hyphen was rejoined). Wording unchanged. Meanings: none.'
+    else:
+        base += 'Corrected text: CC BY-SA 4.0. Meanings: CC0 1.0 (AI draft, unreviewed).'
+    out += [f"## {d['title']} ({tid})", '', base, '']
     if d.get('second_source'):
         out += [f"Second source: [{d['second_source']['name']}]({d['second_source']['url']}) — public domain; {d['second_source'].get('reading', '')}.", '']
-    out += [f"Native Marathi reader review: {(d.get('review') or {}).get('native_marathi') or 'not reviewed'}.", '',
-            '| # | where | before | after | kind | basis | sources | status | in |', '|---|---|---|---|---|---|---|---|---|']
-    for i, c in enumerate(d['corrections'], 1):
-        out.append(f"| {i} | {c['where']} | {c['from']} | {c['to']} | {c['kind']} | {c['basis']} | {', '.join(c['sources']) or '—'} | {c['status']} | {c['release']} |")
+    out += [f"Native Marathi reader review: {(d.get('review') or {}).get('native_marathi') or 'not reviewed'}.", '']
+    if d['corrections']:
+        out += ['| # | where | before | after | kind | basis | sources | status | in |', '|---|---|---|---|---|---|---|---|---|']
+        for i, c in enumerate(d['corrections'], 1):
+            out.append(f"| {i} | {c['where']} | {c['from']} | {c['to']} | {c['kind']} | {c['basis']} | {', '.join(c['sources']) or '—'} | {c['status']} | {c['release']} |")
+    elif d.get('kind') == 'aarti':
+        out += ['No corrections. Wiki markup was removed; wording, verse numbers and refrains (ध्रु / धृ) are as printed.', '']
+    else:
+        out += ['No corrections recorded.', '']
     var_rows = []
     blks = d.get('front', []) + d['verses'] + ([dict(d['refrain'], label='ध्रुपद')] if d.get('refrain') else [])
     for blk in blks:
-        where = blk.get('label') or ('॥' + dn(blk['n']) + '॥')
+        where = blk.get('label') or (('॥' + dn(blk['n']) + '॥') if 'n' in blk else blk.get('id', ''))
         for v in blk.get('variants', []):
             var_rows.append(f"| {where} | {v['reading']} | {', '.join(v['sources'])} | {v['note']} |")
     if var_rows:
@@ -152,8 +164,18 @@ for g in catalog['groups']:
     if any(e.get('deity') == g['id'] for e in live):
         used.add(g['cover'])
         if g.get('cover_thumb'): used.add(g['cover_thumb'])
+def listed(sub, pat):
+    out = []
+    for dirpath, _, files in os.walk(rel(sub)):
+        for n in files:
+            if re.search(pat, n):
+                p = os.path.relpath(os.path.join(dirpath, n), ROOT).replace(os.sep, '/')
+                if sub in ('data', 'covers') and p not in used:
+                    continue
+                out.append(p)
+    return sorted(out)
 for sub, pat in [('data', r'\.json$'), ('covers', r'\.(svg|json)$'), ('fonts', r'\.(woff2|txt)$'), ('icons', r'\.png$'), ('reminders', r'\.ics$')]:
-    runtime += sorted(f'{sub}/{n}' for n in os.listdir(rel(sub)) if re.search(pat, n) and (sub not in ('data', 'covers') or f'{sub}/{n}' in used))
+    runtime += listed(sub, pat)
 art_files = []
 for dirpath, _, files in os.walk(rel('art')):
     for n in files:

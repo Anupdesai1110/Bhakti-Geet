@@ -1,0 +1,49 @@
+{
+ "schema": 2,
+ "id": "aarti-namo",
+ "kind": "aarti",
+ "title": "नमो नमो एंबे",
+ "short": "नमो नमो",
+ "subtitle": "कन्नड",
+ "lang": "kn",
+ "source": {
+  "site": "mr.wikisource.org",
+  "page": "नित्यनेमावली/आरत्या",
+  "rev_id": 225096,
+  "url": "https://mr.wikisource.org/w/index.php?oldid=225096",
+  "chapter_url": "https://mr.wikisource.org/wiki/नित्यनेमावली/आरत्या",
+  "credit": "विकिस्रोत योगदानकर्ते (Wikisource contributors). नित्यनेमावली, संपादक R. D. Ranade, Academy of Comparative Philosophy and Religion, Belagavi, 1987",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ },
+ "licenses": {
+  "text": "CC BY-SA 4.0 — नित्यनेमावली (संपादक R. D. Ranade, Academy of Comparative Philosophy and Religion, Belagavi, 1987), मराठी विकिस्रोतावरील पाठ. विकि-मार्कअप साफ केला आहे; शब्द, अंक व ध्रु जसेच्या तसे आहेत."
+ },
+ "markup_note": "Wiki markup, page headers and the chapter index were removed. Wording, verse numbers and refrain markers are as printed. Kannada aartis are in Devanagari in this edition.",
+ "front": [],
+ "verses": [
+  {
+   "text_id": "aarti-namo",
+   "n": 1,
+   "devanagari": "नमो नमो एंबे ।\nगुरुवे कडेघायिसु तंदे ॥ प.॥\nहर हर ||\nसदाभरित एन्न हृदयकमळदोळु ||\nसुधा अमृतवनु सुरिसुवि एंबे || प.||\nआशे माडिबंदे |\nनिन्न अनुभवदोळु कुंते ॥\nमोसवागदे भासुर प्रणमदोळु |\nनिराशतपदोळु निळिसिदि तंदे ॥ १।।"
+  },
+  {
+   "text_id": "aarti-namo",
+   "n": 2,
+   "devanagari": "अर्थवागुदंते अनुमान बिटटु होगुवंते ॥\nसत्यदि शिवभजनि नित्यदि माडुवाग ।\nव्यर्थ चिंतेगळ परिहारिसो तंदे ||२||"
+  },
+  {
+   "text_id": "aarti-namo",
+   "n": 3,
+   "devanagari": "पुण्य सुकृतदिंदे ।\nनिमगे एल्ल जीवगळोंदे ||\nबल्लिद श्रीगुरु बसवलिंगगे ।\nमंगळारति बेळगुवेनंबे।|३।।"
+  }
+ ],
+ "back": [],
+ "corrections": [],
+ "sources": {
+  "NITYA": {
+   "name": "नित्यनेमावली, संपादक R. D. Ranade, Academy of Comparative Philosophy and Religion, Belagavi, 1987 — मराठी विकिस्रोत, आरत्या (आवृत्ती 225096, मूळ आधार)",
+   "url": "https://mr.wikisource.org/w/index.php?oldid=225096"
+  }
+ }
+}

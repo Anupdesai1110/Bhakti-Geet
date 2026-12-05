@@ -1,9 +1,9 @@
 # दुरुस्त्या व पाठभेद (Corrections and variants)
 
-Policy: the pinned wiki revision (Wikisource for the stotras, Wikibooks for the aartis) is the base text. A reading is changed only when it is a clear error
+Policy: the pinned wiki revision is the base text. A reading is changed only when it is a clear error
 (typo, broken word, grammar, metre) **and** the corrected reading is attested in at least one other source.
 Readings where sources merely differ are recorded as variants and left unchanged for the human reviewer.
-This file is generated from `data/*.json` by `tools_build_data.py`.
+This file is generated from `data/*.json` and `data/aarti/*.json` by `tools_build_data.py`.
 
 ## श्रीरामरक्षास्तोत्रम् (ramraksha)
 
@@ -134,3 +134,198 @@ Sources:
 - **HP**: [hindipath.com – भीमरूपी महारुद्रा](https://hindipath.com/bhimrupi-maharudra/)
 - **BM**: [bolimarathi.com – मारुती स्तोत्र](https://bolimarathi.com/maruti-stotra-in-marathi/)
 - **AS**: [AstroSage – Maruti stotra](https://www.astrosage.com/dharma-karma/maruti-stotra.asp)
+
+## जय जया दासबोधा (aarti-dasbodha)
+
+Base: [mr.wikisource.org — नित्यनेमावली/आरत्या](https://mr.wikisource.org/w/index.php?oldid=225096), revision 225096, विकिस्रोत योगदानकर्ते (Wikisource contributors). नित्यनेमावली, संपादक R. D. Ranade, Academy of Comparative Philosophy and Religion, Belagavi, 1987, CC BY-SA 4.0. Markup cleaned (page furniture and wiki syntax removed; a word split only by a line-end hyphen was rejoined). Wording unchanged. Meanings: none.
+
+Native Marathi reader review: not reviewed.
+
+No corrections. Wiki markup was removed; wording, verse numbers and refrains (ध्रु / धृ) are as printed.
+
+
+Sources:
+
+- **NITYA**: [नित्यनेमावली, संपादक R. D. Ranade, Academy of Comparative Philosophy and Religion, Belagavi, 1987 — मराठी विकिस्रोत, आरत्या (आवृत्ती 225096, मूळ आधार)](https://mr.wikisource.org/w/index.php?oldid=225096)
+
+## सुखसहिता दुःख रहिता (aarti-sukhasahita)
+
+Base: [mr.wikisource.org — नित्यनेमावली/आरत्या](https://mr.wikisource.org/w/index.php?oldid=225096), revision 225096, विकिस्रोत योगदानकर्ते (Wikisource contributors). नित्यनेमावली, संपादक R. D. Ranade, Academy of Comparative Philosophy and Religion, Belagavi, 1987, CC BY-SA 4.0. Markup cleaned (page furniture and wiki syntax removed; a word split only by a line-end hyphen was rejoined). Wording unchanged. Meanings: none.
+
+Native Marathi reader review: not reviewed.
+
+No corrections. Wiki markup was removed; wording, verse numbers and refrains (ध्रु / धृ) are as printed.
+
+
+Sources:
+
+- **NITYA**: [नित्यनेमावली, संपादक R. D. Ranade, Academy of Comparative Philosophy and Religion, Belagavi, 1987 — मराठी विकिस्रोत, आरत्या (आवृत्ती 225096, मूळ आधार)](https://mr.wikisource.org/w/index.php?oldid=225096)
+
+## पंचप्राणवेंब आरति माडीरि (aarti-panchaprana)
+
+Base: [mr.wikisource.org — नित्यनेमावली/आरत्या](https://mr.wikisource.org/w/index.php?oldid=225096), revision 225096, विकिस्रोत योगदानकर्ते (Wikisource contributors). नित्यनेमावली, संपादक R. D. Ranade, Academy of Comparative Philosophy and Religion, Belagavi, 1987, CC BY-SA 4.0. Markup cleaned (page furniture and wiki syntax removed; a word split only by a line-end hyphen was rejoined). Wording unchanged. Meanings: none.
+
+Native Marathi reader review: not reviewed.
+
+No corrections. Wiki markup was removed; wording, verse numbers and refrains (ध्रु / धृ) are as printed.
+
+
+Sources:
+
+- **NITYA**: [नित्यनेमावली, संपादक R. D. Ranade, Academy of Comparative Philosophy and Religion, Belagavi, 1987 — मराठी विकिस्रोत, आरत्या (आवृत्ती 225096, मूळ आधार)](https://mr.wikisource.org/w/index.php?oldid=225096)
+
+## आरती करा हो सज्जन (aarti-sajjan)
+
+Base: [mr.wikisource.org — नित्यनेमावली/आरत्या](https://mr.wikisource.org/w/index.php?oldid=225096), revision 225096, विकिस्रोत योगदानकर्ते (Wikisource contributors). नित्यनेमावली, संपादक R. D. Ranade, Academy of Comparative Philosophy and Religion, Belagavi, 1987, CC BY-SA 4.0. Markup cleaned (page furniture and wiki syntax removed; a word split only by a line-end hyphen was rejoined). Wording unchanged. Meanings: none.
+
+Native Marathi reader review: not reviewed.
+
+No corrections. Wiki markup was removed; wording, verse numbers and refrains (ध्रु / धृ) are as printed.
+
+
+Sources:
+
+- **NITYA**: [नित्यनेमावली, संपादक R. D. Ranade, Academy of Comparative Philosophy and Religion, Belagavi, 1987 — मराठी विकिस्रोत, आरत्या (आवृत्ती 225096, मूळ आधार)](https://mr.wikisource.org/w/index.php?oldid=225096)
+
+## आरति ज्ञानराजा (aarti-dnyanaraja)
+
+Base: [mr.wikisource.org — नित्यनेमावली/आरत्या](https://mr.wikisource.org/w/index.php?oldid=225096), revision 225096, विकिस्रोत योगदानकर्ते (Wikisource contributors). नित्यनेमावली, संपादक R. D. Ranade, Academy of Comparative Philosophy and Religion, Belagavi, 1987, CC BY-SA 4.0. Markup cleaned (page furniture and wiki syntax removed; a word split only by a line-end hyphen was rejoined). Wording unchanged. Meanings: none.
+
+Native Marathi reader review: not reviewed.
+
+No corrections. Wiki markup was removed; wording, verse numbers and refrains (ध्रु / धृ) are as printed.
+
+
+Sources:
+
+- **NITYA**: [नित्यनेमावली, संपादक R. D. Ranade, Academy of Comparative Philosophy and Religion, Belagavi, 1987 — मराठी विकिस्रोत, आरत्या (आवृत्ती 225096, मूळ आधार)](https://mr.wikisource.org/w/index.php?oldid=225096)
+
+## कर्पूरारति एत्ति बेळगिरि (aarti-karpura)
+
+Base: [mr.wikisource.org — नित्यनेमावली/आरत्या](https://mr.wikisource.org/w/index.php?oldid=225096), revision 225096, विकिस्रोत योगदानकर्ते (Wikisource contributors). नित्यनेमावली, संपादक R. D. Ranade, Academy of Comparative Philosophy and Religion, Belagavi, 1987, CC BY-SA 4.0. Markup cleaned (page furniture and wiki syntax removed; a word split only by a line-end hyphen was rejoined). Wording unchanged. Meanings: none.
+
+Native Marathi reader review: not reviewed.
+
+No corrections. Wiki markup was removed; wording, verse numbers and refrains (ध्रु / धृ) are as printed.
+
+
+Sources:
+
+- **NITYA**: [नित्यनेमावली, संपादक R. D. Ranade, Academy of Comparative Philosophy and Religion, Belagavi, 1987 — मराठी विकिस्रोत, आरत्या (आवृत्ती 225096, मूळ आधार)](https://mr.wikisource.org/w/index.php?oldid=225096)
+
+## जय जय काडसिद्धा (aarti-kadasiddha)
+
+Base: [mr.wikisource.org — नित्यनेमावली/आरत्या](https://mr.wikisource.org/w/index.php?oldid=225096), revision 225096, विकिस्रोत योगदानकर्ते (Wikisource contributors). नित्यनेमावली, संपादक R. D. Ranade, Academy of Comparative Philosophy and Religion, Belagavi, 1987, CC BY-SA 4.0. Markup cleaned (page furniture and wiki syntax removed; a word split only by a line-end hyphen was rejoined). Wording unchanged. Meanings: none.
+
+Native Marathi reader review: not reviewed.
+
+No corrections. Wiki markup was removed; wording, verse numbers and refrains (ध्रु / धृ) are as printed.
+
+
+Sources:
+
+- **NITYA**: [नित्यनेमावली, संपादक R. D. Ranade, Academy of Comparative Philosophy and Religion, Belagavi, 1987 — मराठी विकिस्रोत, आरत्या (आवृत्ती 225096, मूळ आधार)](https://mr.wikisource.org/w/index.php?oldid=225096)
+
+## जय जय जय जय आरति माडुवे (aarti-maduve)
+
+Base: [mr.wikisource.org — नित्यनेमावली/आरत्या](https://mr.wikisource.org/w/index.php?oldid=225096), revision 225096, विकिस्रोत योगदानकर्ते (Wikisource contributors). नित्यनेमावली, संपादक R. D. Ranade, Academy of Comparative Philosophy and Religion, Belagavi, 1987, CC BY-SA 4.0. Markup cleaned (page furniture and wiki syntax removed; a word split only by a line-end hyphen was rejoined). Wording unchanged. Meanings: none.
+
+Native Marathi reader review: not reviewed.
+
+No corrections. Wiki markup was removed; wording, verse numbers and refrains (ध्रु / धृ) are as printed.
+
+
+Sources:
+
+- **NITYA**: [नित्यनेमावली, संपादक R. D. Ranade, Academy of Comparative Philosophy and Religion, Belagavi, 1987 — मराठी विकिस्रोत, आरत्या (आवृत्ती 225096, मूळ आधार)](https://mr.wikisource.org/w/index.php?oldid=225096)
+
+## ज्योति बेळगुतदे (aarti-jyoti)
+
+Base: [mr.wikisource.org — नित्यनेमावली/आरत्या](https://mr.wikisource.org/w/index.php?oldid=225096), revision 225096, विकिस्रोत योगदानकर्ते (Wikisource contributors). नित्यनेमावली, संपादक R. D. Ranade, Academy of Comparative Philosophy and Religion, Belagavi, 1987, CC BY-SA 4.0. Markup cleaned (page furniture and wiki syntax removed; a word split only by a line-end hyphen was rejoined). Wording unchanged. Meanings: none.
+
+Native Marathi reader review: not reviewed.
+
+No corrections. Wiki markup was removed; wording, verse numbers and refrains (ध्रु / धृ) are as printed.
+
+
+Sources:
+
+- **NITYA**: [नित्यनेमावली, संपादक R. D. Ranade, Academy of Comparative Philosophy and Religion, Belagavi, 1987 — मराठी विकिस्रोत, आरत्या (आवृत्ती 225096, मूळ आधार)](https://mr.wikisource.org/w/index.php?oldid=225096)
+
+## नमो नमो एंबे (aarti-namo)
+
+Base: [mr.wikisource.org — नित्यनेमावली/आरत्या](https://mr.wikisource.org/w/index.php?oldid=225096), revision 225096, विकिस्रोत योगदानकर्ते (Wikisource contributors). नित्यनेमावली, संपादक R. D. Ranade, Academy of Comparative Philosophy and Religion, Belagavi, 1987, CC BY-SA 4.0. Markup cleaned (page furniture and wiki syntax removed; a word split only by a line-end hyphen was rejoined). Wording unchanged. Meanings: none.
+
+Native Marathi reader review: not reviewed.
+
+No corrections. Wiki markup was removed; wording, verse numbers and refrains (ध्रु / धृ) are as printed.
+
+
+Sources:
+
+- **NITYA**: [नित्यनेमावली, संपादक R. D. Ranade, Academy of Comparative Philosophy and Religion, Belagavi, 1987 — मराठी विकिस्रोत, आरत्या (आवृत्ती 225096, मूळ आधार)](https://mr.wikisource.org/w/index.php?oldid=225096)
+
+## मंगलं महालिंग (aarti-mahalinga)
+
+Base: [mr.wikisource.org — नित्यनेमावली/आरत्या](https://mr.wikisource.org/w/index.php?oldid=225096), revision 225096, विकिस्रोत योगदानकर्ते (Wikisource contributors). नित्यनेमावली, संपादक R. D. Ranade, Academy of Comparative Philosophy and Religion, Belagavi, 1987, CC BY-SA 4.0. Markup cleaned (page furniture and wiki syntax removed; a word split only by a line-end hyphen was rejoined). Wording unchanged. Meanings: none.
+
+Native Marathi reader review: not reviewed.
+
+No corrections. Wiki markup was removed; wording, verse numbers and refrains (ध्रु / धृ) are as printed.
+
+
+Sources:
+
+- **NITYA**: [नित्यनेमावली, संपादक R. D. Ranade, Academy of Comparative Philosophy and Religion, Belagavi, 1987 — मराठी विकिस्रोत, आरत्या (आवृत्ती 225096, मूळ आधार)](https://mr.wikisource.org/w/index.php?oldid=225096)
+
+## जयदेव जयदेव जय सद्गुरुराया (aarti-sadgururaya)
+
+Base: [mr.wikisource.org — नित्यनेमावली/आरत्या](https://mr.wikisource.org/w/index.php?oldid=225096), revision 225096, विकिस्रोत योगदानकर्ते (Wikisource contributors). नित्यनेमावली, संपादक R. D. Ranade, Academy of Comparative Philosophy and Religion, Belagavi, 1987, CC BY-SA 4.0. Markup cleaned (page furniture and wiki syntax removed; a word split only by a line-end hyphen was rejoined). Wording unchanged. Meanings: none.
+
+Native Marathi reader review: not reviewed.
+
+No corrections. Wiki markup was removed; wording, verse numbers and refrains (ध्रु / धृ) are as printed.
+
+
+Sources:
+
+- **NITYA**: [नित्यनेमावली, संपादक R. D. Ranade, Academy of Comparative Philosophy and Religion, Belagavi, 1987 — मराठी विकिस्रोत, आरत्या (आवृत्ती 225096, मूळ आधार)](https://mr.wikisource.org/w/index.php?oldid=225096)
+
+## जयदेव जयदेव जयसद्गुरु रामा (aarti-sadgururama)
+
+Base: [mr.wikisource.org — नित्यनेमावली/आरत्या](https://mr.wikisource.org/w/index.php?oldid=225096), revision 225096, विकिस्रोत योगदानकर्ते (Wikisource contributors). नित्यनेमावली, संपादक R. D. Ranade, Academy of Comparative Philosophy and Religion, Belagavi, 1987, CC BY-SA 4.0. Markup cleaned (page furniture and wiki syntax removed; a word split only by a line-end hyphen was rejoined). Wording unchanged. Meanings: none.
+
+Native Marathi reader review: not reviewed.
+
+No corrections. Wiki markup was removed; wording, verse numbers and refrains (ध्रु / धृ) are as printed.
+
+
+Sources:
+
+- **NITYA**: [नित्यनेमावली, संपादक R. D. Ranade, Academy of Comparative Philosophy and Religion, Belagavi, 1987 — मराठी विकिस्रोत, आरत्या (आवृत्ती 225096, मूळ आधार)](https://mr.wikisource.org/w/index.php?oldid=225096)
+
+## जय जय श्रीगुरुदेवा (aarti-gurudeva)
+
+Base: [mr.wikisource.org — नित्यनेमावली/आरत्या](https://mr.wikisource.org/w/index.php?oldid=225096), revision 225096, विकिस्रोत योगदानकर्ते (Wikisource contributors). नित्यनेमावली, संपादक R. D. Ranade, Academy of Comparative Philosophy and Religion, Belagavi, 1987, CC BY-SA 4.0. Markup cleaned (page furniture and wiki syntax removed; a word split only by a line-end hyphen was rejoined). Wording unchanged. Meanings: none.
+
+Native Marathi reader review: not reviewed.
+
+No corrections. Wiki markup was removed; wording, verse numbers and refrains (ध्रु / धृ) are as printed.
+
+
+Sources:
+
+- **NITYA**: [नित्यनेमावली, संपादक R. D. Ranade, Academy of Comparative Philosophy and Religion, Belagavi, 1987 — मराठी विकिस्रोत, आरत्या (आवृत्ती 225096, मूळ आधार)](https://mr.wikisource.org/w/index.php?oldid=225096)
+
+## ऐसी आरति त्रिभुवन तारै (aarti-kabir)
+
+Base: [mr.wikisource.org — नित्यनेमावली/आरत्या](https://mr.wikisource.org/w/index.php?oldid=225096), revision 225096, विकिस्रोत योगदानकर्ते (Wikisource contributors). नित्यनेमावली, संपादक R. D. Ranade, Academy of Comparative Philosophy and Religion, Belagavi, 1987, CC BY-SA 4.0. Markup cleaned (page furniture and wiki syntax removed; a word split only by a line-end hyphen was rejoined). Wording unchanged. Meanings: none.
+
+Native Marathi reader review: not reviewed.
+
+No corrections. Wiki markup was removed; wording, verse numbers and refrains (ध्रु / धृ) are as printed.
+
+
+Sources:
+
+- **NITYA**: [नित्यनेमावली, संपादक R. D. Ranade, Academy of Comparative Philosophy and Religion, Belagavi, 1987 — मराठी विकिस्रोत, आरत्या (आवृत्ती 225096, मूळ आधार)](https://mr.wikisource.org/w/index.php?oldid=225096)

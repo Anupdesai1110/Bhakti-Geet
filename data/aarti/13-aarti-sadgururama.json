@@ -1,0 +1,66 @@
+{
+ "schema": 2,
+ "id": "aarti-sadgururama",
+ "kind": "aarti",
+ "title": "जयदेव जयदेव जयसद्गुरु रामा",
+ "short": "सद्गुरु रामा",
+ "subtitle": "मराठी",
+ "lang": "mr",
+ "source": {
+  "site": "mr.wikisource.org",
+  "page": "नित्यनेमावली/आरत्या",
+  "rev_id": 225096,
+  "url": "https://mr.wikisource.org/w/index.php?oldid=225096",
+  "chapter_url": "https://mr.wikisource.org/wiki/नित्यनेमावली/आरत्या",
+  "credit": "विकिस्रोत योगदानकर्ते (Wikisource contributors). नित्यनेमावली, संपादक R. D. Ranade, Academy of Comparative Philosophy and Religion, Belagavi, 1987",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ },
+ "licenses": {
+  "text": "CC BY-SA 4.0 — नित्यनेमावली (संपादक R. D. Ranade, Academy of Comparative Philosophy and Religion, Belagavi, 1987), मराठी विकिस्रोतावरील पाठ. विकि-मार्कअप साफ केला आहे; शब्द, अंक व ध्रु जसेच्या तसे आहेत."
+ },
+ "markup_note": "Wiki markup, page headers and the chapter index were removed. Wording, verse numbers and refrain markers are as printed. Kannada aartis are in Devanagari in this edition.",
+ "front": [
+  {
+   "id": "note",
+   "kind": "prose",
+   "devanagari": "प. पूज्य श्रीसमर्थ गुरुदेव रामचंद्र दत्तात्रय रानडे यांची आरती"
+  }
+ ],
+ "verses": [
+  {
+   "text_id": "aarti-sadgururama",
+   "n": 1,
+   "devanagari": "जयदेव जयदेव जयसद्गुरु रामा ।\nगुरुदेवा रामा ॥\nआरति ओवाळू तुज आत्मारामा ||ध्रु० ॥\nजंबुखंडी ग्रामी कर्नाटक देशी ।\nरामेश्वर वरदाने अवतार घेशी ।\nउमदीशानुग्रह तुज लाभे बाल्यदशीं ।\nसाधनयोगें कैवल्याचा प्रभु होशी ||१||"
+  },
+  {
+   "text_id": "aarti-sadgururama",
+   "n": 2,
+   "devanagari": "गुरुलिंगजंगम प्रभुचा तूं नव अवतार |\nसद्गुरु उमदीशाचा शिष्योत्तम थोर |\nभक्तिपयाचा प्रेषित सिद्ध महोदार |\nसाक्षात्काराचा तूं महाभाष्यकार ||२||"
+  },
+  {
+   "text_id": "aarti-sadgururama",
+   "n": 3,
+   "devanagari": "निंबाळाश्रम तव हें मुक्तीचें तीर्थं ।\nपरमार्थाचें मंदिर अध्यात्मपीठ |\nध्यानाची नेमाची असे साधनपेठ ।\nभक्तजनांना वाटे भूवरि वैकुंठ || ३ ||"
+  },
+  {
+   "text_id": "aarti-sadgururama",
+   "n": 4,
+   "devanagari": "भक्तीची फल्गुनदी पुनरपि प्रकटाया |\nजडजीवां ताराया अवतार घ्यावा ।\nभक्तजनांचें वांछित पुरवा गुरुदेवा ।\nलक्ष्मीसुत प्रार्थितसे धरूनि नम्रभावा ॥४॥"
+  }
+ ],
+ "back": [
+  {
+   "id": "close",
+   "kind": "prose",
+   "devanagari": "जयदेव जयदेव ||"
+  }
+ ],
+ "corrections": [],
+ "sources": {
+  "NITYA": {
+   "name": "नित्यनेमावली, संपादक R. D. Ranade, Academy of Comparative Philosophy and Religion, Belagavi, 1987 — मराठी विकिस्रोत, आरत्या (आवृत्ती 225096, मूळ आधार)",
+   "url": "https://mr.wikisource.org/w/index.php?oldid=225096"
+  }
+ }
+}

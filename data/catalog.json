@@ -29,6 +29,16 @@
    "id": "ramdas",
    "kind": "saint",
    "name": "समर्थ रामदास"
+  },
+  {
+   "id": "aarti",
+   "kind": "deity",
+   "name": "आरती",
+   "cover": "art/vitthal-temple-pandharpur.webp",
+   "cover_thumb": "art/thumbs/vitthal-temple-pandharpur.webp",
+   "cover_w": 1200,
+   "cover_h": 1600,
+   "cover_label": "पंढरपूरचे श्री विठ्ठल-रुक्मिणी मंदिर: काळ्या कातळाच्या तटभिंती, नामदेव द्वार आणि पायऱ्या चढणारे भाविक, आणि मंदिराचे कोरीव शिखर."
   }
  ],
  "languages": [
@@ -43,8 +53,23 @@
   {
    "id": "hi",
    "name": "हिंदी"
+  },
+  {
+   "id": "kn",
+   "name": "कन्नड"
   }
  ],
+ "aarti_credit": {
+  "work": "नित्यनेमावली",
+  "editor": "R. D. Ranade",
+  "publisher": "Academy of Comparative Philosophy and Religion, Belagavi",
+  "year": "1987",
+  "license": "CC BY-SA 4.0",
+  "via": "Marathi Wikisource",
+  "page_url": "https://mr.wikisource.org/wiki/नित्यनेमावली/आरत्या",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "note": "विकि-मार्कअप व पानांचे डोके साफ केले आहेत. ओळीच्या शेवटी तुटलेला शब्द जोडला आहे. शब्द, कडवे व ध्रु जसेच्या तसे आहेत. कन्नड आरत्या या आवृत्तीत देवनागरीत आहेत."
+ },
  "texts": [
   {
    "id": "ramraksha",
@@ -83,6 +108,186 @@
     "भीमरूपी",
     "स्तोत्र"
    ]
+  },
+  {
+   "id": "aarti-dasbodha",
+   "kind": "aarti",
+   "file": "data/aarti/01-aarti-dasbodha.json",
+   "title": "जय जया दासबोधा",
+   "short": "दासबोध",
+   "lang": "mr",
+   "deity": "aarti",
+   "groups": ["aarti"],
+   "verses": 3,
+   "cover_lines": ["जय जया दासबोधा"]
+  },
+  {
+   "id": "aarti-sukhasahita",
+   "kind": "aarti",
+   "file": "data/aarti/02-aarti-sukhasahita.json",
+   "title": "सुखसहिता दुःख रहिता",
+   "short": "सुखसहिता",
+   "lang": "mr",
+   "deity": "aarti",
+   "groups": ["aarti"],
+   "verses": 2,
+   "cover_lines": ["सुखसहिता", "दुःख रहिता"]
+  },
+  {
+   "id": "aarti-panchaprana",
+   "kind": "aarti",
+   "file": "data/aarti/03-aarti-panchaprana.json",
+   "title": "पंचप्राणवेंब आरति माडीरि",
+   "short": "पंचप्राण",
+   "lang": "kn",
+   "deity": "aarti",
+   "groups": ["aarti"],
+   "verses": 3,
+   "cover_lines": ["पंचप्राणवेंब", "आरति माडीरि"]
+  },
+  {
+   "id": "aarti-sajjan",
+   "kind": "aarti",
+   "file": "data/aarti/04-aarti-sajjan.json",
+   "title": "आरती करा हो सज्जन",
+   "short": "सज्जन",
+   "lang": "mr",
+   "deity": "aarti",
+   "groups": ["aarti"],
+   "verses": 3,
+   "cover_lines": ["आरती करा", "हो सज्जन"]
+  },
+  {
+   "id": "aarti-dnyanaraja",
+   "kind": "aarti",
+   "file": "data/aarti/05-aarti-dnyanaraja.json",
+   "title": "आरति ज्ञानराजा",
+   "short": "ज्ञानराजा",
+   "lang": "mr",
+   "deity": "aarti",
+   "groups": ["aarti"],
+   "verses": 3,
+   "cover_lines": ["आरति ज्ञानराजा"]
+  },
+  {
+   "id": "aarti-karpura",
+   "kind": "aarti",
+   "file": "data/aarti/06-aarti-karpura.json",
+   "title": "कर्पूरारति एत्ति बेळगिरि",
+   "short": "कर्पूरारति",
+   "lang": "kn",
+   "deity": "aarti",
+   "groups": ["aarti"],
+   "verses": 2,
+   "cover_lines": ["कर्पूरारति", "एत्ति बेळगिरि"]
+  },
+  {
+   "id": "aarti-kadasiddha",
+   "kind": "aarti",
+   "file": "data/aarti/07-aarti-kadasiddha.json",
+   "title": "जय जय काडसिद्धा",
+   "short": "काडसिद्धा",
+   "lang": "kn",
+   "deity": "aarti",
+   "groups": ["aarti"],
+   "verses": 3,
+   "cover_lines": ["जय जय काडसिद्धा"]
+  },
+  {
+   "id": "aarti-maduve",
+   "kind": "aarti",
+   "file": "data/aarti/08-aarti-maduve.json",
+   "title": "जय जय जय जय आरति माडुवे",
+   "short": "आरति माडुवे",
+   "lang": "kn",
+   "deity": "aarti",
+   "groups": ["aarti"],
+   "verses": 6,
+   "cover_lines": ["जय जय जय जय", "आरति माडुवे"]
+  },
+  {
+   "id": "aarti-jyoti",
+   "kind": "aarti",
+   "file": "data/aarti/09-aarti-jyoti.json",
+   "title": "ज्योति बेळगुतदे",
+   "short": "ज्योति",
+   "lang": "kn",
+   "deity": "aarti",
+   "groups": ["aarti"],
+   "verses": 3,
+   "cover_lines": ["ज्योति बेळगुतदे"]
+  },
+  {
+   "id": "aarti-namo",
+   "kind": "aarti",
+   "file": "data/aarti/10-aarti-namo.json",
+   "title": "नमो नमो एंबे",
+   "short": "नमो नमो",
+   "lang": "kn",
+   "deity": "aarti",
+   "groups": ["aarti"],
+   "verses": 3,
+   "cover_lines": ["नमो नमो एंबे"]
+  },
+  {
+   "id": "aarti-mahalinga",
+   "kind": "aarti",
+   "file": "data/aarti/11-aarti-mahalinga.json",
+   "title": "मंगलं महालिंग",
+   "short": "महालिंग",
+   "lang": "kn",
+   "deity": "aarti",
+   "groups": ["aarti"],
+   "verses": 3,
+   "cover_lines": ["मंगलं महालिंग"]
+  },
+  {
+   "id": "aarti-sadgururaya",
+   "kind": "aarti",
+   "file": "data/aarti/12-aarti-sadgururaya.json",
+   "title": "जयदेव जयदेव जय सद्गुरुराया",
+   "short": "सद्गुरुराया",
+   "lang": "mr",
+   "deity": "aarti",
+   "groups": ["aarti"],
+   "verses": 4,
+   "cover_lines": ["जयदेव जयदेव", "जय सद्गुरुराया"]
+  },
+  {
+   "id": "aarti-sadgururama",
+   "kind": "aarti",
+   "file": "data/aarti/13-aarti-sadgururama.json",
+   "title": "जयदेव जयदेव जयसद्गुरु रामा",
+   "short": "सद्गुरु रामा",
+   "lang": "mr",
+   "deity": "aarti",
+   "groups": ["aarti"],
+   "verses": 4,
+   "cover_lines": ["जयदेव जयदेव", "जयसद्गुरु रामा"]
+  },
+  {
+   "id": "aarti-gurudeva",
+   "kind": "aarti",
+   "file": "data/aarti/14-aarti-gurudeva.json",
+   "title": "जय जय श्रीगुरुदेवा",
+   "short": "श्रीगुरुदेवा",
+   "lang": "mr",
+   "deity": "aarti",
+   "groups": ["aarti"],
+   "verses": 5,
+   "cover_lines": ["जय जय श्रीगुरुदेवा"]
+  },
+  {
+   "id": "aarti-kabir",
+   "kind": "aarti",
+   "file": "data/aarti/15-aarti-kabir.json",
+   "title": "ऐसी आरति त्रिभुवन तारै",
+   "short": "कबीर",
+   "lang": "hi",
+   "deity": "aarti",
+   "groups": ["aarti"],
+   "verses": 5,
+   "cover_lines": ["ऐसी आरति", "त्रिभुवन तारै"]
   }
  ]
 }

@@ -1,0 +1,54 @@
+{
+ "schema": 2,
+ "id": "aarti-sadgururaya",
+ "kind": "aarti",
+ "title": "जयदेव जयदेव जय सद्गुरुराया",
+ "short": "सद्गुरुराया",
+ "subtitle": "मराठी",
+ "lang": "mr",
+ "source": {
+  "site": "mr.wikisource.org",
+  "page": "नित्यनेमावली/आरत्या",
+  "rev_id": 225096,
+  "url": "https://mr.wikisource.org/w/index.php?oldid=225096",
+  "chapter_url": "https://mr.wikisource.org/wiki/नित्यनेमावली/आरत्या",
+  "credit": "विकिस्रोत योगदानकर्ते (Wikisource contributors). नित्यनेमावली, संपादक R. D. Ranade, Academy of Comparative Philosophy and Religion, Belagavi, 1987",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ },
+ "licenses": {
+  "text": "CC BY-SA 4.0 — नित्यनेमावली (संपादक R. D. Ranade, Academy of Comparative Philosophy and Religion, Belagavi, 1987), मराठी विकिस्रोतावरील पाठ. विकि-मार्कअप साफ केला आहे; शब्द, अंक व ध्रु जसेच्या तसे आहेत."
+ },
+ "markup_note": "Wiki markup, page headers and the chapter index were removed. Wording, verse numbers and refrain markers are as printed. Kannada aartis are in Devanagari in this edition.",
+ "front": [],
+ "verses": [
+  {
+   "text_id": "aarti-sadgururaya",
+   "n": 1,
+   "devanagari": "जयदेव जयदेव जय सद्गुरुराया |\nजय अंबुराया ।।\nओवाळू पंचारति प्रेमे तव पाया ।। ध्रु० ।।\nजीर्णोद्धार कराया आत्मज्ञानाचा ।\nझालासे अवतार भक्तीभावाचा ||\nप्रभाव पाहूनी गुरुनी अंत:शक्तीचा ।\nप्रेमे तुज घट दिधला अमृतनामाचा ॥१॥"
+  },
+  {
+   "text_id": "aarti-sadgururaya",
+   "n": 2,
+   "devanagari": "भक्तीभावे तनमन गुरुपदी अर्पियले।\nत्रिकाल साधन करुनी ते वन उद्धरिलें ॥\nसेवा तव पाहुनिया भाऊराय भुलले ।\n'झालो धन्य' म्हणुनी बिरूद बांधियले ||२||"
+  },
+  {
+   "text_id": "aarti-sadgururaya",
+   "n": 3,
+   "devanagari": "सादर सद्गुरुचरणीं सर्वार्पण केले ।\n'माझे मीपण' तेणे विरूनिया गेले ||\nपरमानंदी अवघे मन ते मावळले |\nआत्मपदावरी श्रीगुरुराये भूषविले ||३||"
+  },
+  {
+   "text_id": "aarti-sadgururaya",
+   "n": 4,
+   "devanagari": "सद्गुरुनामाचा तो डंका वाजविला |\nकर्नाटक महाराष्ट्री झेंडा रोवियला ||\nजीवनमुक्तीचा निजमार्गहि दावियला |\nआरति करुनी पावन दास राम झाला ||४||"
+  }
+ ],
+ "back": [],
+ "corrections": [],
+ "sources": {
+  "NITYA": {
+   "name": "नित्यनेमावली, संपादक R. D. Ranade, Academy of Comparative Philosophy and Religion, Belagavi, 1987 — मराठी विकिस्रोत, आरत्या (आवृत्ती 225096, मूळ आधार)",
+   "url": "https://mr.wikisource.org/w/index.php?oldid=225096"
+  }
+ }
+}

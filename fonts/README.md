@@ -8,6 +8,10 @@ static Regular instance (wght 400, wdth 100), subset to the whole Devanagari blo
 All OpenType layout features and the Marathi (MAR) and Sanskrit (SAN) language systems are kept.
 Noto has no Reserved Font Name, so the family name is unchanged. Licence: `OFL.txt`.
 
+The Kannada aartis in नित्यनेमावली are printed in Devanagari in the Wikisource text, so this face covers them.
+`Noto Serif Kannada` and `Noto Sans Kannada` are named later in the CSS stack only as a fallback if a Kannada-script
+character ever appears and the device already has one of those fonts. No Kannada font file is bundled.
+
 ## Cover titles: Gotu (outlines only, no font file)
 The calligraphic title lines on the covers are not set in a font at run time. They are SVG
 outlines in `../covers/titles.json`, made once with HarfBuzz (correct Devanagari shaping:
